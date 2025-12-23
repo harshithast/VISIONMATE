@@ -1,0 +1,61 @@
+name: visionmate
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Voice and sound
+  speech_to_text: ^7.3.0
+  flutter_tts: ^4.2.3
+  vibration: ^3.1.4
+
+  # Utilities
+  intl: ^0.20.2
+  shared_preferences: ^2.3.2
+  battery_plus: ^7.0.0
+  url_launcher: ^6.3.0
+  material_design_icons_flutter: ^7.0.7296
+
+  # Location + Map
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  flutter_map: ^3.1.0
+  latlong2: ^0.8.1
+  positioned_tap_detector_2: ^1.0.4
+  # Emergency Call Feature
+  flutter_contacts: ^1.1.9+2
+
+  flutter_phone_direct_caller: ^2.1.0
+  permission_handler: ^12.0.1
+  # Camera + M
+  camera: ^0.11.0
+  image: ^4.5.4 
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+  google_mlkit_text_recognition: ^0.15.0
+  google_mlkit_commons: ^0.11.0
+  tflite_flutter: ^0.10.3
+  
+  
+dependency_overrides:
+  tflite_flutter: ^0.10.3
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+     - assets/models/currency_model.tflite
+     - assets/models/labels.json
+     - assets/sounds/
